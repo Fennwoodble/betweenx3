@@ -65,12 +65,12 @@ export class App extends React.Component<any, any> {
   searchkit:SearchkitManager
 
   constructor() {
+    super()
     const host = "http://demo.searchkit.co/api/movies"
     this.searchkit = new SearchkitManager(host)
     this.searchkit.translateFunction = (key)=> {
       return {"pagination.next":"Next Page", "pagination.previous":"Previous Page"}[key]
     }
-    super()
   }
 
 
